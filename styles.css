@@ -1,0 +1,12 @@
+header{
+    background-color: aquamarine;
+    color:blanchedalmond;
+    text-align: center;
+    padding: 20px;
+}
+nav li{
+    display: inline-block;
+}
+body{
+    margin:0;
+}
