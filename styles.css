@@ -9,4 +9,27 @@ nav li{
 }
 body{
     margin:0;
+    background-color: lightsteelblue;
+    color: blanchedalmond;
+}
+section{
+    background-color: mediumaquamarine;
+    border: 10px;
+    text-align: center;
+    border-radius: 20px;
+    width: 50%;
+    margin: auto;
+
+}
+section li{
+    display: inline-block;
+    padding: 20px;
+}
+article{
+    background-color: mediumaquamarine;
+    border: 10px;
+    text-align: center;
+    border-radius: 20px;
+    width: 50%;
+    margin: auto;
 }
